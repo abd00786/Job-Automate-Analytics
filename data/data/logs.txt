@@ -1,0 +1,33 @@
+[22:50:22] ⏭️ Skipped external apply: Node Js Developer - https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[22:50:27] ⏭️ Skipped external apply: Fullstack Developer - https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:51:51] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:51:51] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[22:54:14] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:54:14] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[22:56:55] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:56:55] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[22:57:39] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:57:39] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[22:58:33] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[22:58:33] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[23:00:39] ❌ No apply button found: https://www.naukri.com/mnjuser/recommendedjobs
+[23:00:43] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[23:00:59] ✅ Applied: Unknown
+[23:01:14] ✅ Applied: Is Naukri Priority Applicant useful?
+[23:01:18] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[23:01:29] ✅ Applied: Increase your profile visibility up to 3 times
+[23:01:40] ✅ Applied: Unknown
+[23:02:46] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[23:02:46] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[23:02:53] ⏭️ Skipped external apply: React JS Developer - 4-7 - Delhi - https://www.naukri.com/job-listings-react-developer-videosdk-live-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-3-years-090625504165
+[23:02:58] ⏭️ Skipped external apply: React Developer - https://www.naukri.com/job-listings-react-developer-add-technologies-hyderabad-1-to-4-years-100426501390
+[23:03:09] ✅ Applied: Urgent Opening For React Developer (Must Know Typescript)
+[23:03:17] ⏭️ Skipped external apply: React Developer_Infosys - https://www.naukri.com/job-listings-react-developer-esenceweb-nashik-pune-1-to-6-years-041225503130
+[23:03:23] ⏭️ Skipped external apply: React Developer_Infosys - https://www.naukri.com/job-listings-react-developer-info-spry-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-6-years-120725502704
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-prudas-technologies-private-limited-noida-1-to-3-years-251024501557
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-relinns-technologies-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-070225505697
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-videosdk-live-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-3-years-090625504165
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-add-technologies-hyderabad-1-to-4-years-100426501390
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-esenceweb-nashik-pune-1-to-6-years-041225503130
+[23:11:07] ⏭️ Already applied: https://www.naukri.com/job-listings-react-developer-info-spry-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-6-years-120725502704
+[23:11:12] ⏭️ Skipped external apply: MNC looking For React & .NET Developer - https://www.naukri.com/job-listings-react-developer-bumppy-media-pvt-ltd-noida-2-to-4-years-070725500731

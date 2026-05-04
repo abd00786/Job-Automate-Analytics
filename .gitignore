@@ -1,0 +1,33 @@
+# Credentials — never commit this
+.env
+
+# Data files with personal info
+data/cookies.pkl
+data/applied_jobs.json
+data/logs.txt
+data/skills_data.json
+data/jd_skills.json
+data/exhausted_pages.json
+data/backups/
+data/ATS_Report_*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Debug scripts
+debug_apply_modal.py
+debug_chips.py
+temp_pagination_inspect.py
+data/temp_inspect.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
